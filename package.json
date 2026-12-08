@@ -1,0 +1,16 @@
+{
+  "name": "hola-mundo-devops",
+  "version": "1.0.0",
+  "description": "Aplicacion web Hola Mundo con Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
